@@ -151,6 +151,65 @@ git rebase --continue
 - [ ] Edit a commit message.
 - [ ] Drop a commit.
 
+## 10. Cherry-pick
+
+Cherry-pick applies a specific commit from another branch to the current branch.
+
+### Basic Cherry-pick
+
+```bash
+git cherry-pick <commit-hash>
+```
+
+Applies the selected commit and creates a new commit.
+
+### Cherry-pick without Commit
+
+```bash
+git cherry-pick -n <commit-hash>
+```
+
+Applies changes without automatically creating a commit. Changes remain staged.
+
+### Cherry-pick Options
+
+```bash
+git cherry-pick --continue
+git cherry-pick --abort
+git cherry-pick --skip
+```
+
+- `--continue`: Continues after resolving conflicts.
+- `--abort`: Cancels an ongoing cherry-pick operation.
+- `--skip`: Skips the current commit in a multi-commit cherry-pick sequence.
+
+### Handling Conflicts
+
+1. Open the conflicted file.
+2. Resolve the conflict manually.
+3. Stage the resolved file:
+
+```bash
+git add filename
+```
+
+4. Continue the cherry-pick:
+
+```bash
+git cherry-pick --continue
+```
+
+### Practice
+
+- Create a branch.
+- Make a new commit.
+- Switch to another branch.
+- Apply the commit using cherry-pick.
+- Repeat using `cherry-pick -n`.
+- Review and manually commit the staged changes.
+
+**Important:** Cherry-pick creates a new commit with a different hash from the original commit.
+
 ## Author
 
 Mobin-Mojaveri
