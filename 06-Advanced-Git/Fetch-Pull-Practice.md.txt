@@ -1,0 +1,13 @@
+# Git Fetch and Pull Practice
+
+## Git Fetch
+Downloads changes from the remote repository
+without integrating them into the current branch.
+
+## Git Pull
+Downloads remote changes and integrates them
+into the current branch.
+
+## Difference
+Fetch = Download only
+Pull = Download + Integrate
